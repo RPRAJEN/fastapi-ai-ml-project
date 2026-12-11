@@ -6,7 +6,7 @@ How the complete execution happens This is the actual sequence:
 4. [Download Python – Official Website.](https://www.python.org/downloads/?utm_source=chatgpt.com)
 5. double click the downloaded file.
 6. click install now.
-7. wait untill installation xomplete.
+7. wait untill installation complete.
 8. To verify python installation open command prompt run below command
    python --version
    it's ahows Python 3.13.x.
